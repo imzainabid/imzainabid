@@ -17,7 +17,7 @@ Currently pursuing a **BS in Data Science**, with an interest in software engine
 
 ### 🛠️ Tech Stack
 
-**Frontend:** React.js, Next.js, React Native, JavaScript, HTML, CSS, Tailwind CSS
+**Frontend:** React.js, Next.js, React Native, JavaScript, TypeScript, HTML, CSS, Tailwind CSS
 
 **State Management:** Redux, Redux-Saga, Zustand, Context API
 
@@ -34,7 +34,7 @@ Building high-quality frontend applications, improving software engineering fund
 ### 📫 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/zain-ali-17b988361
-- Email: Your professional email address
+- Email: zain.ali2005.dev@gmail.com
 
 ---
 
