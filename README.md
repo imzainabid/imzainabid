@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Zain Abid 👋
 
-<!--
-**imzainabid/imzainabid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | React.js | Next.js | React Native
 
-Here are some ideas to get you started:
+I'm a Frontend Developer with 1.5 years of professional experience building modern, responsive web and mobile applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently pursuing a **BS in Data Science**, with an interest in software engineering, data science, and emerging technologies.
+
+### 🚀 About Me
+
+- 💻 Working with React.js, Next.js, and React Native.
+- ⚡ Experienced in building production-ready web and mobile applications.
+- 🔌 Experienced in REST API integration, authentication, and payment integrations.
+- 🧪 Familiar with Jest and frontend testing.
+- 🎓 BS Data Science student.
+- 🌱 Continuously learning and improving my engineering skills.
+
+### 🛠️ Tech Stack
+
+**Frontend:** React.js, Next.js, React Native, JavaScript, HTML, CSS, Tailwind CSS
+
+**State Management:** Redux, Redux-Saga, Zustand, Context API
+
+**Backend & Integration:** REST APIs, Firebase, JWT
+
+**Tools:** Git, GitHub, Jest
+
+**Payments & Authentication:** Stripe, Crossmint, Azure AD
+
+### 🎯 Current Focus
+
+Building high-quality frontend applications, improving software engineering fundamentals, and exploring the intersection of software development and data science.
+
+### 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/zain-ali-17b988361
+- Email: Your professional email address
+
+---
+
+⭐ Thanks for visiting my profile!
